@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portada de Blanca</title>
+<style>
+:root {
+  --fondo: #fbfaf8; --papel: #ffffff; --texto: #1a1a19; --suave: #6b6b66;
+  --linea: #e3e0d9; --acento: #8c2f1f; --destacado: #f4f1ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #14141a; --papel: #1c1c23; --texto: #eceae6; --suave: #9b9a95;
+    --linea: #2e2e38; --acento: #e08a74; --destacado: #22222b;
+  }
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; background: var(--fondo); color: var(--texto);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", system-ui, sans-serif;
+  line-height: 1.5; -webkit-font-smoothing: antialiased;
+}
+.contenedor { max-width: 1100px; margin: 0 auto; padding: 0 20px 64px; }
+header.principal {
+  border-bottom: 2px solid var(--texto); margin-bottom: 28px;
+  padding: 36px 0 14px; display: flex; flex-wrap: wrap;
+  align-items: baseline; justify-content: space-between; gap: 8px;
+}
+header.principal h1 {
+  font-family: Georgia, "Times New Roman", serif; font-size: 2.1rem;
+  margin: 0; letter-spacing: -0.02em;
+}
+header.principal .sello { color: var(--suave); font-size: 0.82rem; }
+h2.seccion {
+  font-family: Georgia, serif; font-size: 1.1rem; text-transform: uppercase;
+  letter-spacing: 0.08em; margin: 40px 0 14px; padding-bottom: 6px;
+  border-bottom: 1px solid var(--linea);
+}
+.rejilla { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 18px; }
+.noticia {
+  background: var(--papel); border: 1px solid var(--linea); border-radius: 10px;
+  padding: 16px 18px;
+}
+.noticia h3 {
+  font-family: Georgia, serif; font-size: 1.05rem; font-weight: 600;
+  margin: 4px 0 0; line-height: 1.32;
+}
+.noticia a { color: inherit; text-decoration: none; }
+.noticia a:hover { text-decoration: underline; text-decoration-color: var(--acento); }
+.meta {
+  margin: 0; font-size: 0.72rem; text-transform: uppercase;
+  letter-spacing: 0.06em; color: var(--acento); font-weight: 600;
+}
+.resumen { margin: 8px 0 0; font-size: 0.88rem; color: var(--suave); }
+.tambien { margin: 8px 0 0; font-size: 0.76rem; color: var(--suave); font-style: italic; }
+.rejilla.portada { grid-template-columns: repeat(auto-fill, minmax(330px, 1fr)); }
+.destacada { background: var(--destacado); border-color: transparent; }
+.destacada h3 { font-size: 1.3rem; }
+.destacada:first-child { grid-column: 1 / -1; }
+.destacada:first-child h3 { font-size: 1.7rem; }
+footer {
+  margin-top: 56px; padding-top: 18px; border-top: 1px solid var(--linea);
+  font-size: 0.78rem; color: var(--suave);
+}
+footer h4 { margin: 0 0 8px; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em; }
+footer ul { margin: 0; padding-left: 18px; }
+.fallo { color: var(--acento); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="contenedor">
+<header class="principal">
+  <h1>Portada de Blanca</h1>
+  <span class="sello">Actualizado 03/12/2026 a las 22:58</span>
+</header>
+<h2 class="seccion">Lo mas importante</h2>
+<div class="rejilla portada">
+      <article class="noticia destacada">
+        <p class="meta">ABC &middot; hace 1 h</p>
+        <h3><a href="https://www.abc.es/espana/anticorrupcion-pide-interrogar-leire-diez-dolset-cerdan-20261203134858-nt.html" target="_blank" rel="noopener noreferrer">Anticorrupción pide interrogar a Leire Díez, Dolset y Santos Cerdán antes de decidir sobre la imputación de Sánchez</a></h3>
+        <p class="resumen">La Fiscalía Anticorrupción no cree que sea el momento de decidir sobre la imputación de Pedro Sánchez. En su informe, remitido al juez del caso &#x27;cloacas&#x27;, el Ministerio Público explica que antes de…</p>
+        <p class="tambien">Tambien en El Mundo, El Pais, La Vanguardia</p>
+      </article>
+      <article class="noticia destacada">
+        <p class="meta">eldiario.es &middot; hace 1 h</p>
+        <h3><a href="https://www.eldiario.es/politica/tribunal-cuentas-rechaza-avalar-contabilidad-vox-limitaciones-informacion-entregado_1_13715677.html" target="_blank" rel="noopener noreferrer">El Tribunal de Cuentas rechaza avalar la contabilidad de Vox por las &quot;limitaciones&quot; de la información que ha entregado</a></h3>
+        <p class="resumen">A Vox y a otras dos formaciones se les acusa de incumplir el deber de colaboración con el Tribunal de Cuentas al no atender los requerimientos del fiscalizador. Estas faltas podrían constituir…</p>
+        <p class="tambien">Tambien en El Pais, La Vanguardia, El Mundo</p>
+      </article>
+      <article class="noticia destacada">
+        <p class="meta">El Pais &middot; hace 2 h</p>
+        <h3><a href="https://elpais.com/cultura/2026-12-03/la-rae-no-llega-a-un-consenso-y-aplaza-una-semana-la-eleccion-de-su-nuevo-director.html" target="_blank" rel="noopener noreferrer">Inés Fernández-Ordóñez y Juan Luis Cebrián se disputarán la semana que viene la dirección de la RAE al no alcanzarse una mayoría en la primera votación</a></h3>
+        <p class="resumen">El actual director, Santiago Muñoz Machado, explica que los académicos no han llegado a un acuerdo y quedan emplazados al siguiente pleno</p>
+        <p class="tambien">Tambien en ABC, eldiario.es</p>
+      </article>
+      <article class="noticia destacada">
+        <p class="meta">ABC &middot; hace 1 h</p>
+        <h3><a href="https://www.abc.es/economia/transportes-informa-fin-obras-linea-madridsevilla-tras-20261203181915-nt.html" target="_blank" rel="noopener noreferrer">Transportes informa del fin de las obras en la línea Madrid-Sevilla, pero no anuncia fecha de reapertura</a></h3>
+        <p class="resumen">Las obras para la restitución de la línea de alta velocidad Madrid-Sevilla, a su paso por Urda (Toledo), ya han finalizado , pero el servicio solo se reanudará cuando se hayan concluido…</p>
+        <p class="tambien">Tambien en El Pais, El Mundo</p>
+      </article>
+      <article class="noticia destacada">
+        <p class="meta">El Pais &middot; hace 3 h</p>
+        <h3><a href="https://elpais.com/us/2026-12-03/jensen-huang-reconoce-que-se-produjo-contrabando-de-chips-de-nvidia-a-china.html" target="_blank" rel="noopener noreferrer">Jensen Huang reconoce que se produjo contrabando de chips de Nvidia a China</a></h3>
+        <p class="resumen">El consejero delegado del mayor fabricante de semiconductores del mundo asegura en una dura audiencia en el Senado que desconocía las irregularidades. Los senadores le llaman “mentiroso” y cuestionan…</p>
+        <p class="tambien">Tambien en eldiario.es, El Mundo</p>
+      </article>
+</div>
+<h2 class="seccion">Mercados y economia</h2>
+<div class="rejilla">
+      <article class="noticia">
+        <p class="meta">MarketWatch &middot; hace 1 h</p>
+        <h3><a href="https://www.marketwatch.com/story/how-warren-buffetts-stock-selection-strategy-can-live-forever-b8efc8bd?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">How Warren Buffett’s stock-selection strategy can live forever</a></h3>
+        <p class="resumen">Researchers have discovered an investment formula that matches Berkshire Hathaway’s long-term return</p>
+        <p class="tambien">Tambien en Expansion Mercados</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">CNBC &middot; hace 14 min</p>
+        <h3><a href="https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html" target="_blank" rel="noopener noreferrer">Jensen Huang hearing takeaways: Nvidia CEO&#x27;s interrogation shows probe ramping up</a></h3>
+        <p class="resumen">Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">MarketWatch &middot; hace 19 min</p>
+        <h3><a href="https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">Anthropic shares reach a new high as cybersecurity fears spike</a></h3>
+        <p class="resumen">Anthropic has called cybersecurity “one of our most important near-term opportunities.”</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">CNBC &middot; hace 44 min</p>
+        <h3><a href="https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html" target="_blank" rel="noopener noreferrer">Trump says he received phone call from Warsh ahead of Fed meeting</a></h3>
+        <p class="resumen">Trump said the pair discussed the economy and the labor market.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">CNBC &middot; hace 23 min</p>
+        <h3><a href="https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html" target="_blank" rel="noopener noreferrer">Dow snaps 7-day rally; Nasdaq gains despite slump in Nvidia shares</a></h3>
+        <p class="resumen">Investors looked past concerns that artificial intelligence could threaten current cybersecurity infrastructure.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">MarketWatch &middot; hace 25 min</p>
+        <h3><a href="https://www.marketwatch.com/story/microns-stock-is-now-a-buy-and-more-of-goldman-sachss-new-calls-on-the-chip-sector-d31622b6?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">Micron’s stock is now a ‘buy’ — and more of Goldman Sachs’s new calls on the chip sector</a></h3>
+        <p class="resumen">A Goldman Sachs analyst believes that Micron’s stock has been unfairly beaten down, but he’s taking a more cautious view of Seagate shares.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">CNBC &middot; hace 1 h</p>
+        <h3><a href="https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html" target="_blank" rel="noopener noreferrer">AI is fueling a cyberattack explosion. The cryptography finding is a &#x27;major earthquake&#x27;</a></h3>
+        <p class="resumen">Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">CNBC &middot; hace 21 min</p>
+        <h3><a href="https://www.cnbc.com/2026/12/03/tesla-sa.html" target="_blank" rel="noopener noreferrer">Tesla Chair Robyn Denholm says company hasn&#x27;t reached merger agreement with SpaceX</a></h3>
+        <p class="resumen">At Tesla&#x27;s annual shareholders meeting, Chair Robyn Denholm said the automaker hasn&#x27;t come to terms with SpaceX on a deal.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">CNBC &middot; hace 18 min</p>
+        <h3><a href="https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html" target="_blank" rel="noopener noreferrer">Anthropic rises 8%, closing above $111.50 debut price</a></h3>
+        <p class="resumen">The company completed the biggest IPO on record in November, but trading has been off to a volatile start.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">Expansion Mercados &middot; hace 2 h</p>
+        <h3><a href="https://www.expansion.com/mercados/criptomonedas/2026/12/03/temores-riesgo-computacion-cuantica-lleva-bitcoin-minimos-2024.html" target="_blank" rel="noopener noreferrer">Los temores al riesgo por la computación cuántica lleva el bitcoin a mínimos de 2024</a></h3>
+        <p class="resumen">Ocho grandes firmas tecnológicas instan a adoptar estándares de criptografía postcuántica y hacen saltar las alarmas. El bitcoin retrocede más de un 8%. Leer</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">Financial Times &middot; hace 1 h</p>
+        <h3><a href="https://www.ft.com/content/319cf763-44ce-4597-bfd6-518d73038f39?syn-25a6b1a6=1" target="_blank" rel="noopener noreferrer">OpenAI and Anthropic disclosures triggered US encryption warning</a></h3>
+        <p class="resumen">Discoveries signalled that the technology would come under threat from AI sooner than anticipated</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">MarketWatch &middot; hace 29 min</p>
+        <h3><a href="https://www.marketwatch.com/story/belief-in-buying-the-dip-is-near-an-all-time-high-why-thats-a-warning-sign-for-stocks-f4f73221?mod=mw_rss_topstories" target="_blank" rel="noopener noreferrer">Belief in ‘buying the dip’ is near an all-time high. Why that’s a warning sign for stocks.</a></h3>
+        <p class="resumen">Investor overconfidence may signal the top of a bull market</p>
+        
+      </article>
+</div>
+<h2 class="seccion">Espana</h2>
+<div class="rejilla">
+      <article class="noticia">
+        <p class="meta">El Pais &middot; hace 6 h</p>
+        <h3><a href="https://elpais.com/espana/2026-12-03/un-juzgado-rechaza-la-denuncia-de-begona-gomez-contra-el-pp-por-su-video-con-ia-de-la-campana-electoral.html" target="_blank" rel="noopener noreferrer">Un juzgado rechaza la denuncia de Begoña Gómez contra el PP por su vídeo con IA en la campaña electoral</a></h3>
+        <p class="resumen">La jueza descarta que haya “hostigamiento” o “humillación” en la actuación de los populares</p>
+        <p class="tambien">Tambien en eldiario.es, ABC</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">El Pais &middot; hace 6 h</p>
+        <h3><a href="https://elpais.com/espana/2026-12-03/la-jueza-cita-a-la-numero-dos-de-marlaska-por-la-gestion-de-la-entrada-masiva-en-ceuta.html" target="_blank" rel="noopener noreferrer">La jueza imputa a la ‘número dos’ de Marlaska por la gestión de la entrada masiva en Ceuta</a></h3>
+        <p class="resumen">La instructora de la Audiencia Nacional cita a declarar como investigada a Aina Calvo el próximo 9 de diciembre</p>
+        <p class="tambien">Tambien en La Vanguardia, El Mundo</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">La Vanguardia &middot; hace 11 h</p>
+        <h3><a href="https://www.lavanguardia.com/politica/20261203/11699781/feijoo-abascal-mantienen-reunion-presencial-iniciar-negociaciones.html" target="_blank" rel="noopener noreferrer">Feijóo y Abascal se reúnen para “darle a España un Gobierno estable lo más pronto posible”</a></h3>
+        <p class="resumen">Los líderes de PP y Vox establecen las líneas de actuación para llegar a un pacto</p>
+        <p class="tambien">Tambien en El Pais, El Mundo</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">El Pais &middot; hace 10 h</p>
+        <h3><a href="https://elpais.com/espana/2026-12-03/el-rey-recuerda-que-la-entrada-masiva-de-migrantes-en-ceuta-fue-un-gravisimo-atentado-contra-la-frontera.html" target="_blank" rel="noopener noreferrer">El Rey recuerda en Bruselas que la entrada masiva de migrantes en Ceuta fue un “gravísimo atentado” contra la frontera</a></h3>
+        <p class="resumen">Felipe VI interviene en el Comité de las Regiones de la Unión Europea, donde la ciudad autónoma y Melilla estrenan representación propia</p>
+        <p class="tambien">Tambien en El Mundo, ABC</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">La Vanguardia &middot; hace 2 h</p>
+        <h3><a href="https://www.lavanguardia.com/politica/20261203/11700324/tribunal-justicia-ue-abre-puerta-amnistia-jove-salvado.html" target="_blank" rel="noopener noreferrer">El Tribunal de Justicia de la UE avala la amnistía de Jové y Salvadó</a></h3>
+        <p class="resumen">El tribunal europeo rechaza las prejudiciales planteadas por el Tribunal Superior de Justicia de Catalunya que habían impedido la aplicación del olvido penal de estos dos militantes de ERC</p>
+        <p class="tambien">Tambien en El Mundo</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">El Pais &middot; hace 6 h</p>
+        <h3><a href="https://elpais.com/television/2026-12-03/canal-sur-modifico-de-una-entrevista-a-feijoo-su-confusion-de-barbastro-con-barbate.html" target="_blank" rel="noopener noreferrer">Canal Sur modificó en una entrevista a Feijóo su confusión de Barbastro con Barbate</a></h3>
+        <p class="resumen">Comisiones Obreras protesta en las redes sociales por el corte del que se defiende la cadena: “No todo vale en una televisión pública cuyo prestigio queda dañado”</p>
+        <p class="tambien">Tambien en eldiario.es</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">El Pais &middot; hace 4 h</p>
+        <h3><a href="https://elpais.com/espana/catalunya/2026-12-03/la-justicia-condena-de-nuevo-al-estafador-del-amor-con-5-anos-y-8-meses-de-prision.html" target="_blank" rel="noopener noreferrer">La justicia condena de nuevo al “estafador del amor” con 5 años y 8 meses de prisión</a></h3>
+        <p class="resumen">Albert Cavallé, que ha sido denunciado por más de una veintena de víctimas, se aprovechó de una mujer con esclerosis múltiple y trastornos de afectividad a quien conoció en Tinder</p>
+        <p class="tambien">Tambien en El Mundo</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">ABC &middot; hace 12 min</p>
+        <h3><a href="https://www.abc.es/deportes/baloncesto/real-madrid-barcelona-directo-jornada-euroliga-baloncesto-20261203120028-di.html" target="_blank" rel="noopener noreferrer">El Madrid no da opción al Barça</a></h3>
+        
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">La Vanguardia &middot; hace 10 h</p>
+        <h3><a href="https://www.lavanguardia.com/internacional/20261203/11699764/polemica-noruega-destitucion-presidente-comite-nobel-paz.html" target="_blank" rel="noopener noreferrer">Polémica en Noruega por la destitución del presidente del Comité del Nobel de la Paz</a></h3>
+        <p class="resumen">La inusual decisión de no renovar a Jorgen Watne Frydnes en su cargo es vista como una amenaza a la independencia del organismo</p>
+        <p class="tambien">Tambien en El Mundo</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">ABC &middot; hace 30 min</p>
+        <h3><a href="https://www.abc.es/internacional/jensen-huang-intenta-despejar-ante-senado-sospechas-20261203193902-nt.html" target="_blank" rel="noopener noreferrer">«¿Usted cree que Elvis está vivo?»: el Congreso abronca a Huang y cuestiona su credibilidad</a></h3>
+        <p class="resumen">Jensen Huang, el polémico consejero delegado de Nvidia, se sometió este jueves a un nuevo suplicio ante los legisladores del Congreso de EE.UU., en un interrogatorio público sobre el escándalo por su…</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">El Mundo &middot; hace 5 h</p>
+        <h3><a href="https://www.elmundo.es/madrid/2026/12/03/6b119c3921efa0d66a8b459d.html" target="_blank" rel="noopener noreferrer">Ayuso confirma que se presentará a la reelección como presidenta del PP de Madrid: &quot;Ilusión, compromiso y ganas&quot;</a></h3>
+        <p class="resumen">El XVIII Congreso de los &#x27;populares&#x27; madrileños se celebrará el 22, 23 y 24 de enero y servirá de lanzadera para las municipales y autonómicas de mayo Leer</p>
+        <p class="tambien">Tambien en ABC</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">La Vanguardia &middot; hace 1 h</p>
+        <h3><a href="https://www.lavanguardia.com/politica/elecciones/20261203/11700279/pp-busca-quitarle-escano-vox-almeria-voto-exterior-psoe-bng-coruna.html" target="_blank" rel="noopener noreferrer">El PP busca quitarle un escaño a Vox en Almería con el voto exterior y el PSOE al BNG en A Coruña</a></h3>
+        <p class="resumen">Los populares también aspiran a arrebatarle un diputado en Tenerife al PSOE, que defiende otro en Asturias ante el Frente Amplio</p>
+        
+      </article>
+</div>
+<h2 class="seccion">Internacional</h2>
+<div class="rejilla">
+      <article class="noticia">
+        <p class="meta">The New York Times &middot; hace 2 h</p>
+        <h3><a href="https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html" target="_blank" rel="noopener noreferrer">Norway’s Governing Party Ousts Chair of Nobel Peace Prize Committee</a></h3>
+        <p class="resumen">The rare upheaval threatens to embroil the normally staid committee in politics and tarnish its reputation.</p>
+        <p class="tambien">Tambien en BBC World, The Guardian</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">BBC World &middot; hace 1 h</p>
+        <h3><a href="https://www.bbc.co.uk/news/articles/ck879rx3ywxxo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Russia strikes shopping centre as wave of deadly attacks causes chaos in Kyiv</a></h3>
+        <p class="resumen">The volume of drones and missiles has overwhelmed air defences and caused bloodshed in Kyiv.</p>
+        <p class="tambien">Tambien en The Guardian</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">Euronews &middot; hace 4 h</p>
+        <h3><a href="https://es.euronews.com/2026/12/03/alemania-cita-al-embajador-ruso-tras-la-caida-de-un-dron-junto-a-su-embajada-en-kyiv" target="_blank" rel="noopener noreferrer">Alemania cita al embajador ruso tras la caída de un dron junto a su embajada en Kiev</a></h3>
+        <p class="resumen">Capitales europeas sufren presiones por ataques rusos cerca de embajadas en Kiev, choques en la UE sobre migración y un nuevo impuesto húngaro a los ricos.</p>
+        <p class="tambien">Tambien en Deutsche Welle</p>
+      </article>
+      <article class="noticia">
+        <p class="meta">BBC World &middot; hace 22 min</p>
+        <h3><a href="https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&amp;at_campaign=rss" target="_blank" rel="noopener noreferrer">Jensen Huang says AI chips were smuggled into China in bruising Senate hearing</a></h3>
+        <p class="resumen">The Nvidia boss faced an intense grilling from US lawmakers over AI chip smuggling, his affair with an alleged Chinese spy and national security concerns.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">Euronews &middot; hace 29 min</p>
+        <h3><a href="https://es.euronews.com/2026/12/03/el-lider-armenio-se-reune-con-putin-que-presiona-para-que-armenia-cese-su-candidatura-a-la" target="_blank" rel="noopener noreferrer">El líder armenio se reúne con Putin, que presiona para que Armenia cese su candidatura a la UE</a></h3>
+        <p class="resumen">El líder ruso ha declarado ante Pashinián que Armenia no puede ser simultáneamente miembro de la UE y de la Unión Económica Euroasiática.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">Euronews &middot; hace 34 min</p>
+        <h3><a href="https://es.euronews.com/2026/12/03/guatemala-hallazgo-tumbas-reales-mayas-pozo-ritual-restos-humanos" target="_blank" rel="noopener noreferrer">Dos tumbas reales y un pozo con restos de más de 100 personas: Guatemala revela nuevos secretos de los mayas</a></h3>
+        <p class="resumen">Los arqueólogos han localizado restos de más de un centenar de personas con evidencias de decapitación, descarnamiento y cremación, así como joyas y ofrendas funerarias de más de 1.500 años de…</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">Deutsche Welle &middot; hace 1 h</p>
+        <h3><a href="https://www.dw.com/es/le-pen-promete-revocar-el-reconocimiento-francés-del-estado-palestino/a-80136870?maca=spa-rss-sp-all-1122-rdf" target="_blank" rel="noopener noreferrer">Le Pen promete revocar el reconocimiento francés del Estado palestino</a></h3>
+        <p class="resumen">Sim embargo, aseguró que será &quot;la primera en defender con fervor la existencia de dos Estados&quot; cuando Hamás desaparezca.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">The New York Times &middot; hace 55 min</p>
+        <h3><a href="https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html" target="_blank" rel="noopener noreferrer">Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu</a></h3>
+        <p class="resumen">Naftali Bennett, a key opposition leader, had threatened to derail Gadi Eisenkot’s efforts to form a government. A mutiny in Mr. Bennett’s party put them back on track.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">Euronews &middot; hace 1 h</p>
+        <h3><a href="https://es.euronews.com/2026/12/03/director-nvidia-admite-contrabando-chips-fuera-estados-unidos" target="_blank" rel="noopener noreferrer">El director de Nvidia admite que existe un contrabando de sus chips fuera de Estados Unidos</a></h3>
+        <p class="resumen">Ante la comisión senatorial que le interrogaba, Jensen Huang ha prometido reforzar la seguridad de Nvidia mientras los legisladores lo interrogaban por presunto espionaje, violaciones de exportación…</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">The New York Times &middot; hace 1 h</p>
+        <h3><a href="https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html" target="_blank" rel="noopener noreferrer">Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns</a></h3>
+        <p class="resumen">Having vowed obedience and often financially dependent, monks, nuns, friars and priests are seen as particularly vulnerable to abuse by their superiors.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">The New York Times &middot; hace 2 h</p>
+        <h3><a href="https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html" target="_blank" rel="noopener noreferrer">Winner of Venezuela’s 2024 Presidential Vote, Edmundo González, Will Return Home</a></h3>
+        <p class="resumen">His return follows that of his ally, María Corina Machado, the country’s most popular opposition leader.</p>
+        
+      </article>
+      <article class="noticia">
+        <p class="meta">Euronews &middot; hace 1 h</p>
+        <h3><a href="https://es.euronews.com/2026/12/03/osce-futuro-rusia-occidente-guerra-ucrania-reunion-suiza" target="_blank" rel="noopener noreferrer">La OSCE afronta una reunión decisiva en Suiza ante las crecientes tensiones con Rusia</a></h3>
+        <p class="resumen">Creada durante la Guerra Fría como foro de diálogo entre los bloques oriental y occidental, la OSCE cuenta con 57 Estados participantes y es la mayor organización de seguridad regional del mundo.</p>
+        
+      </article>
+</div>
+<footer>
+  <h4>Estado de las fuentes</h4>
+  <ul>
+    <li class="fallo">Cinco Dias: HTTP 403 &rarr; revisa su URL en feeds.toml</li>
+    <li class="fallo">El Economista: HTTP 403 &rarr; revisa su URL en feeds.toml</li>
+    <li>ABC: correcto</li>
+    <li>BBC World: correcto</li>
+    <li>CNBC: correcto</li>
+    <li>Deutsche Welle: correcto</li>
+    <li>El Mundo: correcto</li>
+    <li>El Pais: correcto</li>
+    <li>eldiario.es: correcto</li>
+    <li>Euronews: correcto</li>
+    <li>Expansion: correcto</li>
+    <li>Expansion Mercados: correcto</li>
+    <li>Financial Times: correcto</li>
+    <li>La Vanguardia: correcto</li>
+    <li>Le Monde: correcto</li>
+    <li>MarketWatch: correcto</li>
+    <li>RTVE: correcto</li>
+    <li>The Guardian: correcto</li>
+    <li>The New York Times: correcto</li>
+  </ul>
+  <p>17 de 19 fuentes correctas &middot; Pagina generada por <code>build.py</code>. Los titulares y resumenes
+  pertenecen a cada medio; pulsa el titular para leer la noticia en su web.</p>
+</footer>
+</div>
+</body>
+</html>
