@@ -27,8 +27,8 @@ nombre = "Mercados y economia"
 fuentes = [
   { nombre = "Expansion", url = "https://e00-expansion.uecdn.es/rss/portada.xml" },
   { nombre = "Expansion Mercados", url = "https://e00-expansion.uecdn.es/rss/mercados.xml" },
-  { nombre = "Cinco Dias", url = "https://feeds.elpais.com/mrss-s/pages/cd/site/cincodias.elpais.com/portada" },
-  { nombre = "El Economista", url = "https://www.eleconomista.es/rss/rss-category.php?category=mercados" },
+  { nombre = "El Pais Economia", url = "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/economia/portada" },
+  { nombre = "Europa Press Economia", url = "https://www.europapress.es/rss/rss.aspx?ch=00341" },
   { nombre = "MarketWatch", url = "https://feeds.content.dowjones.io/public/rss/mw_topstories" },
   { nombre = "CNBC", url = "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114" },
   { nombre = "Financial Times", url = "https://www.ft.com/rss/home" },
