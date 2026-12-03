@@ -1,0 +1,57 @@
+# ===========================================================================
+#  Configuracion de tu portada. Es el UNICO archivo que necesitas tocar.
+#  Guarda, haz commit y la pagina se regenera sola en la siguiente ejecucion.
+# ===========================================================================
+
+[ajustes]
+titulo = "Portada de Blanca"
+zona_horaria = "Europe/Madrid"
+
+horas_maximas = 24          # ignora noticias mas antiguas que esto
+semivida_horas = 10         # a las 10 h una noticia vale la mitad (baja = mas actualidad)
+items_por_feed = 25         # cuantos titulares se leen de cada medio
+titulares_por_seccion = 12  # cuantos se muestran por seccion
+destacados_portada = 5      # tamano del bloque "Lo mas importante"
+largo_resumen = 200         # caracteres del resumen (0 = sin resumen)
+umbral_agrupacion = 0.5     # 0-1: cuanto deben parecerse dos titulares para
+                            # considerarse la misma noticia (sube si agrupa de mas)
+timeout = 25                # segundos de espera por feed
+
+
+# --- Secciones -------------------------------------------------------------
+# El orden de las secciones es el orden en que aparecen en la pagina.
+# Para quitar una fuente, borra su linea o ponle un # delante.
+
+[[seccion]]
+nombre = "Mercados y economia"
+fuentes = [
+  { nombre = "Expansion", url = "https://e00-expansion.uecdn.es/rss/portada.xml" },
+  { nombre = "Expansion Mercados", url = "https://e00-expansion.uecdn.es/rss/mercados.xml" },
+  { nombre = "Cinco Dias", url = "https://feeds.elpais.com/mrss-s/pages/cd/site/cincodias.elpais.com/portada" },
+  { nombre = "El Economista", url = "https://www.eleconomista.es/rss/rss-category.php?category=mercados" },
+  { nombre = "MarketWatch", url = "https://feeds.content.dowjones.io/public/rss/mw_topstories" },
+  { nombre = "CNBC", url = "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=100003114" },
+  { nombre = "Financial Times", url = "https://www.ft.com/rss/home" },
+]
+
+[[seccion]]
+nombre = "Espana"
+fuentes = [
+  { nombre = "El Pais", url = "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/portada" },
+  { nombre = "El Mundo", url = "https://e00-elmundo.uecdn.es/elmundo/rss/portada.xml" },
+  { nombre = "RTVE", url = "https://api2.rtve.es/rss/temas_noticias.xml" },
+  { nombre = "eldiario.es", url = "https://www.eldiario.es/rss/" },
+  { nombre = "ABC", url = "https://www.abc.es/rss/2.0/portada/" },
+  { nombre = "La Vanguardia", url = "https://www.lavanguardia.com/rss/home.xml" },
+]
+
+[[seccion]]
+nombre = "Internacional"
+fuentes = [
+  { nombre = "BBC World", url = "https://feeds.bbci.co.uk/news/world/rss.xml" },
+  { nombre = "The Guardian", url = "https://www.theguardian.com/world/rss" },
+  { nombre = "The New York Times", url = "https://rss.nytimes.com/services/xml/rss/nyt/World.xml" },
+  { nombre = "Le Monde", url = "https://www.lemonde.fr/rss/une.xml" },
+  { nombre = "Deutsche Welle", url = "https://rss.dw.com/rdf/rss-sp-all" },
+  { nombre = "Euronews", url = "https://es.euronews.com/rss" },
+]

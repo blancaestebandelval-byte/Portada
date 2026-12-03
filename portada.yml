@@ -1,0 +1,48 @@
+name: Actualizar portada
+
+on:
+  schedule:
+    # Horas en UTC. En invierno Madrid va +1, en verano +2.
+    # 06:40 / 12:40 / 18:40 UTC = 07:40 / 13:40 / 19:40 hora peninsular de invierno.
+    - cron: "40 6 * * *"
+    - cron: "40 12 * * *"
+    - cron: "40 18 * * *"
+  workflow_dispatch:        # boton para ejecutarlo a mano desde la pestana Actions
+  push:
+    paths:
+      - "feeds.toml"        # al cambiar las fuentes, regenera al momento
+      - "build.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portada
+  cancel-in-progress: false
+
+jobs:
+  construir:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generar la portada
+        run: python build.py
+
+      - name: Publicar los cambios
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/index.html
+          if git diff --quiet --cached; then
+            echo "Sin cambios respecto a la ejecucion anterior."
+          else
+            git commit -m "Portada actualizada $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
